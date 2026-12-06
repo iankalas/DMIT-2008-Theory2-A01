@@ -1,95 +1,86 @@
+
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Ian Marasigan - Video Editor & Web Developer",
+    "description": "Video editor and web developer based in Edmonton, Alberta, Canada, specializing in creative advertising and digital experiences.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
       "frameworkName": "React",
       "frameworkUrl": "https://react.dev/",
-      "author": "AI under the guidance of DanG-IT Professional"
+      "author": "DanG-IT Professional (starter kit)"
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Ian Marasigan",
+    "jobTitle": "Video Editor & Web Developer",
+    "worksFor": "Independent Creative",
+    "location": "Edmonton, Alberta, Canada",
+    "countryCode": "CA",
+    "nationality": "Canada",
+    "publisherName": "Ian Marasigan",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://www.linkedin.com/in/ian-marasigan-1055a2291/",
+      "https://github.com/iankalas"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Ian Marasigan",
+    "summary": "a video editor and web developer passionate about storytelling, creative advertising and user-friendly websites.",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/iankalas"
       },
       {
         "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
+        "screenReaderLabel": "LinkedIn Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://www.linkedin.com/in/ian-marasigan-1055a2291/"
       }
     ],
     "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
+      "url": "mailto:ianmarasigan.creative@gmail.com",
+      "imageSrc": "/contact-button.svg",
+      "imageAlt": "Contact me by email"
     },
     "image": {
-      "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "src": "/ian-profile.jpg",
+      "alt": "Portrait of Ian Marasigan"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Ian, a Digital Media and IT student at NAIT, video editor and web developer based in Edmonton.",
+    "toolsIntro": "My primary tools include:",
     "tools": [
       "JavaScript",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "WordPress",
+      "Figma",
+      "Adobe Premiere Pro",
+      "DaVinci Resolve"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "I'm passionate about storytelling, video production, creative advertising and web design.",
+    "approach": "I focus on creating engaging videos and websites that are simple, effective and built with a purpose."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "ianmarasigan.creative@gmail.com",
+    "location": "Edmonton, Alberta, Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ian-marasigan-1055a2291/"
       },
       {
-        "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "label": "GitHub",
+        "url": "https://github.com/iankalas"
       }
     ]
   },
@@ -101,7 +92,7 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently studying at NAIT and working in digital media"
   },
   "sections": {
     "schoolAssignment": {
